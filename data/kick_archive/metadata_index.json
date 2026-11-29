@@ -698,5 +698,26 @@
     "timestamp": 1795748176,
     "duration_seconds": 84970000,
     "title": "24/7 @joqnix | VODS AND STREAMS"
+  },
+  "031eced0-f9fd-41e4-95bb-d212046fa3d6": {
+    "platform": "kick",
+    "channel": "joqnix",
+    "timestamp": 1795917740,
+    "duration_seconds": 8350000,
+    "title": "testing dual pc setup from new apartment in japan"
+  },
+  "057b9f80-d928-4bce-8ee2-cf29918d7f11": {
+    "platform": "kick",
+    "channel": "joqnix",
+    "timestamp": 1795917636,
+    "duration_seconds": 85000,
+    "title": "testing dual pc setup from new apartment in japan"
+  },
+  "20fc5bb9-5d94-4c30-8387-2e223bda6b49": {
+    "platform": "kick",
+    "channel": "joqnix",
+    "timestamp": 1795915439,
+    "duration_seconds": 1924000,
+    "title": "testing dual pc setup from new apartment in japan"
   }
 }
