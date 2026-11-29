@@ -5,12 +5,12 @@
     "channel_id": 138623,
     "created_at": "2026-11-29 02:02:20",
     "session_title": "testing dual pc setup from new apartment in japan",
-    "is_live": true,
+    "is_live": false,
     "risk_level_id": null,
     "start_time": "2026-11-29 02:02:18",
-    "source": "https://stream.kick.com/0f3cb0ebce7/ivs/v1/196233775518/ZCkulBebTQZR/2026/11/29/2/2/rxyuRBhuil6g/media/hls/master.m3u8",
+    "source": "",
     "twitch_channel": null,
-    "duration": 0,
+    "duration": 8350000,
     "language": "English",
     "is_mature": false,
     "viewer_count": 2,
@@ -19,7 +19,7 @@
       "src": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720",
       "srcset": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=1080 1920w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720 1280w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=360 480w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=160 284w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=480 640w"
     },
-    "views": 0,
+    "views": 20,
     "video": {
       "id": 136594601,
       "live_stream_id": 140896787,
@@ -28,13 +28,13 @@
       "s3": null,
       "trading_platform_id": null,
       "created_at": "2026-11-29T02:02:21.000000Z",
-      "updated_at": "2026-11-29T02:02:21.000000Z",
+      "updated_at": "2026-11-29T04:23:19.000000Z",
       "uuid": "031eced0-f9fd-41e4-95bb-d212046fa3d6",
-      "views": 0,
+      "views": 20,
       "deleted_at": null,
       "is_pruned": false,
-      "is_private": false,
-      "status": "public"
+      "is_private": true,
+      "status": "subscriber_only"
     },
     "categories": [
       {
@@ -52,7 +52,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 545,
+        "viewers": 146,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
@@ -70,7 +70,7 @@
     "is_live": false,
     "risk_level_id": null,
     "start_time": "2026-11-29 02:00:33",
-    "source": "https://stream.kick.com/0f3cb0ebce7/ivs/v1/196233775518/ZCkulBebTQZR/2026/11/29/2/0/6ajgkZvZaQEr/media/hls/master.m3u8",
+    "source": "",
     "twitch_channel": null,
     "duration": 85000,
     "language": "English",
@@ -90,13 +90,13 @@
       "s3": null,
       "trading_platform_id": null,
       "created_at": "2026-11-29T02:00:36.000000Z",
-      "updated_at": "2026-11-29T02:03:34.000000Z",
+      "updated_at": "2026-11-29T04:22:50.000000Z",
       "uuid": "057b9f80-d928-4bce-8ee2-cf29918d7f11",
       "views": 12,
       "deleted_at": null,
       "is_pruned": false,
-      "is_private": false,
-      "status": "public"
+      "is_private": true,
+      "status": "subscriber_only"
     },
     "categories": [
       {
@@ -114,7 +114,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 545,
+        "viewers": 146,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
@@ -132,7 +132,7 @@
     "is_live": false,
     "risk_level_id": null,
     "start_time": "2026-11-29 01:23:54",
-    "source": "https://stream.kick.com/0f3cb0ebce7/ivs/v1/196233775518/ZCkulBebTQZR/2026/11/29/1/23/sfIFYM3MgxfW/media/hls/master.m3u8",
+    "source": "",
     "twitch_channel": null,
     "duration": 1924000,
     "language": "English",
@@ -152,13 +152,13 @@
       "s3": null,
       "trading_platform_id": null,
       "created_at": "2026-11-29T01:23:59.000000Z",
-      "updated_at": "2026-11-29T01:57:33.000000Z",
+      "updated_at": "2026-11-29T04:22:57.000000Z",
       "uuid": "20fc5bb9-5d94-4c30-8387-2e223bda6b49",
       "views": 24,
       "deleted_at": null,
       "is_pruned": false,
-      "is_private": false,
-      "status": "public"
+      "is_private": true,
+      "status": "subscriber_only"
     },
     "categories": [
       {
@@ -176,69 +176,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 545,
-        "is_fallback": false,
-        "banner": {
-          "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
-          "url": "https://files.kick.com/images/subcategories/415/banner/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b"
-        }
-      }
-    ]
-  },
-  {
-    "id": 139572125,
-    "slug": "e8e9dec60113a9eb-rob-run-2-short-stream-and-we-some-rob-runs-enjp-joqnix",
-    "channel_id": 138623,
-    "created_at": "2026-11-22 12:31:10",
-    "session_title": "Rob Run #2 \u250a \u2726 Short stream and we some rob runs ~   EN/JP | JoqniX",
-    "is_live": false,
-    "risk_level_id": null,
-    "start_time": "2026-11-22 12:31:05",
-    "source": "https://stream.kick.com/0f3cb0ebce7/ivs/v1/196233775518/ZCkulBebTQZR/2026/11/22/12/31/DtXFNDzqjtJf/media/hls/master.m3u8",
-    "twitch_channel": null,
-    "duration": 4123000,
-    "language": "English",
-    "is_mature": false,
-    "viewer_count": 0,
-    "tags": [],
-    "thumbnail": {
-      "src": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720",
-      "srcset": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=1080 1920w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720 1280w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=360 480w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=160 284w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=480 640w"
-    },
-    "views": 4,
-    "video": {
-      "id": 135270073,
-      "live_stream_id": 139572125,
-      "slug": null,
-      "thumb": null,
-      "s3": null,
-      "trading_platform_id": null,
-      "created_at": "2026-11-22T12:31:10.000000Z",
-      "updated_at": "2026-11-22T13:41:28.000000Z",
-      "uuid": "da360668-d891-448e-a350-f88f9c193913",
-      "views": 4,
-      "deleted_at": null,
-      "is_pruned": false,
-      "is_private": false,
-      "status": "public"
-    },
-    "categories": [
-      {
-        "id": 415,
-        "category_id": 1,
-        "name": "VTubers",
-        "slug": "vtubers",
-        "tags": [
-          "Action",
-          "Puzzle",
-          "Adventure Games",
-          "Shooter",
-          "FPS"
-        ],
-        "description": null,
-        "deleted_at": null,
-        "is_mature": false,
-        "viewers": 545,
+        "viewers": 146,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
