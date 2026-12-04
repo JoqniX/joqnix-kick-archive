@@ -1,0 +1,59 @@
+[
+  {
+    "id": "2beb193c-d011-4763-944e-40a8406b8ab5",
+    "chat_id": 91090947,
+    "user_id": 75844488,
+    "content": "[emote:5987284:morphkickRocking]",
+    "type": "message",
+    "metadata": "{\"message_ref\":\"1796294391412\"}",
+    "created_at": "2026-12-03T10:39:51Z",
+    "sender": {
+      "id": 75844488,
+      "slug": "kakashi-hatake-420",
+      "username": "Kakashi_hatake_420",
+      "identity": {
+        "color": "#AAA9FF",
+        "badges": [],
+        "badges_v2": []
+      }
+    }
+  },
+  {
+    "id": "fccc71f5-f469-4be6-aeb9-59260a04774c",
+    "chat_id": 91090947,
+    "user_id": 75844488,
+    "content": "[emote:5747881:collectiblespeepoEvil]",
+    "type": "message",
+    "metadata": "{\"message_ref\":\"1796294390546\"}",
+    "created_at": "2026-12-03T10:39:50Z",
+    "sender": {
+      "id": 75844488,
+      "slug": "kakashi-hatake-420",
+      "username": "Kakashi_hatake_420",
+      "identity": {
+        "color": "#AAA9FF",
+        "badges": [],
+        "badges_v2": []
+      }
+    }
+  },
+  {
+    "id": "0351fcb2-b0c7-46f3-903e-70f20aa73305",
+    "chat_id": 91090947,
+    "user_id": 75844488,
+    "content": "[emote:5747909:collectiblespeepoClown]",
+    "type": "message",
+    "metadata": "{\"message_ref\":\"1796294379854\"}",
+    "created_at": "2026-12-03T10:39:40Z",
+    "sender": {
+      "id": 75844488,
+      "slug": "kakashi-hatake-420",
+      "username": "Kakashi_hatake_420",
+      "identity": {
+        "color": "#AAA9FF",
+        "badges": [],
+        "badges_v2": []
+      }
+    }
+  }
+]
