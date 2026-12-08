@@ -1,5 +1,191 @@
 [
   {
+    "id": 142637669,
+    "slug": "27dbfd4026e38e09-fortnite-18-fortnite-pew-pew-after-a-long-while-also-its-infinite-now-enjp-joqnix",
+    "channel_id": 138623,
+    "created_at": "2026-12-08 11:32:30",
+    "session_title": "Fortnite #18 \u250a \u2726 Fortnite pew pew after a long while! also its infinite now? ~ EN/JP | JoqniX",
+    "is_live": true,
+    "risk_level_id": null,
+    "start_time": "2026-12-08 11:32:25",
+    "source": "",
+    "twitch_channel": null,
+    "duration": 0,
+    "language": "English",
+    "is_mature": false,
+    "viewer_count": 0,
+    "tags": [],
+    "thumbnail": {
+      "src": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720",
+      "srcset": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=1080 1920w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720 1280w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=360 480w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=160 284w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=480 640w"
+    },
+    "views": 0,
+    "video": {
+      "id": 138335385,
+      "live_stream_id": 142637669,
+      "slug": null,
+      "thumb": null,
+      "s3": null,
+      "trading_platform_id": null,
+      "created_at": "2026-12-08T11:32:30.000000Z",
+      "updated_at": "2026-12-08T11:32:30.000000Z",
+      "uuid": "8359a544-bafd-446e-80f3-750731927b20",
+      "views": 0,
+      "deleted_at": null,
+      "is_pruned": false,
+      "is_private": false,
+      "status": "public"
+    },
+    "categories": [
+      {
+        "id": 415,
+        "category_id": 1,
+        "name": "VTubers",
+        "slug": "vtubers",
+        "tags": [
+          "Action",
+          "Puzzle",
+          "Adventure Games",
+          "Shooter",
+          "FPS"
+        ],
+        "description": null,
+        "deleted_at": null,
+        "is_mature": false,
+        "viewers": 124,
+        "is_fallback": false,
+        "banner": {
+          "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
+          "url": "https://files.kick.com/images/subcategories/415/banner/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b"
+        }
+      }
+    ]
+  },
+  {
+    "id": 142636521,
+    "slug": "16cdffd1-fortnite-18-fortnite-pew-pew-after-a-long-while-also-its-infinite-now-enjp-joqnix",
+    "channel_id": 138623,
+    "created_at": "2026-12-08 11:18:24",
+    "session_title": "Fortnite #18 \u250a \u2726 Fortnite pew pew after a long while! also its infinite now? ~ EN/JP | JoqniX",
+    "is_live": false,
+    "risk_level_id": null,
+    "start_time": "2026-12-08 11:18:22",
+    "source": "",
+    "twitch_channel": null,
+    "duration": 769000,
+    "language": "English",
+    "is_mature": false,
+    "viewer_count": 2,
+    "tags": [],
+    "thumbnail": {
+      "src": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720",
+      "srcset": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=1080 1920w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720 1280w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=360 480w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=160 284w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=480 640w"
+    },
+    "views": 8,
+    "video": {
+      "id": 138334237,
+      "live_stream_id": 142636521,
+      "slug": null,
+      "thumb": null,
+      "s3": null,
+      "trading_platform_id": null,
+      "created_at": "2026-12-08T11:18:24.000000Z",
+      "updated_at": "2026-12-08T11:32:45.000000Z",
+      "uuid": "6e5fbd5b-6bd0-4119-ac28-3ca0c6587c04",
+      "views": 8,
+      "deleted_at": null,
+      "is_pruned": false,
+      "is_private": false,
+      "status": "public"
+    },
+    "categories": [
+      {
+        "id": 415,
+        "category_id": 1,
+        "name": "VTubers",
+        "slug": "vtubers",
+        "tags": [
+          "Action",
+          "Puzzle",
+          "Adventure Games",
+          "Shooter",
+          "FPS"
+        ],
+        "description": null,
+        "deleted_at": null,
+        "is_mature": false,
+        "viewers": 124,
+        "is_fallback": false,
+        "banner": {
+          "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
+          "url": "https://files.kick.com/images/subcategories/415/banner/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b"
+        }
+      }
+    ]
+  },
+  {
+    "id": 142625469,
+    "slug": "85dd6b5c274db0a2-gureilla-stream-zatsudan-headless-dual-pc-setup-is-here-new-apartment-enjp-joqnix",
+    "channel_id": 138623,
+    "created_at": "2026-12-08 08:51:23",
+    "session_title": "Gureilla Stream & Zatsudan \u250a \u2726 Headless Dual PC Setup is here + new apartment! ~ EN/JP | JoqniX",
+    "is_live": false,
+    "risk_level_id": null,
+    "start_time": "2026-12-08 08:51:20",
+    "source": "",
+    "twitch_channel": null,
+    "duration": 2472000,
+    "language": "English",
+    "is_mature": false,
+    "viewer_count": 3,
+    "tags": [],
+    "thumbnail": {
+      "src": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720",
+      "srcset": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=1080 1920w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720 1280w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=360 480w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=160 284w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=480 640w"
+    },
+    "views": 20,
+    "video": {
+      "id": 138323185,
+      "live_stream_id": 142625469,
+      "slug": null,
+      "thumb": null,
+      "s3": null,
+      "trading_platform_id": null,
+      "created_at": "2026-12-08T08:51:23.000000Z",
+      "updated_at": "2026-12-08T09:34:08.000000Z",
+      "uuid": "c3ec0f34-aa24-462e-9a6e-a5fe062e84c1",
+      "views": 20,
+      "deleted_at": null,
+      "is_pruned": false,
+      "is_private": false,
+      "status": "public"
+    },
+    "categories": [
+      {
+        "id": 415,
+        "category_id": 1,
+        "name": "VTubers",
+        "slug": "vtubers",
+        "tags": [
+          "Action",
+          "Puzzle",
+          "Adventure Games",
+          "Shooter",
+          "FPS"
+        ],
+        "description": null,
+        "deleted_at": null,
+        "is_mature": false,
+        "viewers": 124,
+        "is_fallback": false,
+        "banner": {
+          "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
+          "url": "https://files.kick.com/images/subcategories/415/banner/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b"
+        }
+      }
+    ]
+  },
+  {
     "id": 141511978,
     "slug": "836c5304fd9a2219-gureilla-stream-zatsudan-headless-dual-pc-setup-is-here-new-apartment-enjp-joqnix",
     "channel_id": 138623,
@@ -52,7 +238,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 1445,
+        "viewers": 124,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
