@@ -52,7 +52,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 183,
+        "viewers": 571,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
@@ -114,7 +114,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 183,
+        "viewers": 571,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
@@ -176,69 +176,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 183,
-        "is_fallback": false,
-        "banner": {
-          "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
-          "url": "https://files.kick.com/images/subcategories/415/banner/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b"
-        }
-      }
-    ]
-  },
-  {
-    "id": 141511978,
-    "slug": "836c5304fd9a2219-gureilla-stream-zatsudan-headless-dual-pc-setup-is-here-new-apartment-enjp-joqnix",
-    "channel_id": 138623,
-    "created_at": "2026-12-02 11:09:06",
-    "session_title": "Gureilla Stream & Zatsudan \u250a \u2726 Headless Dual PC Setup is here + new apartment! ~ EN/JP | JoqniX",
-    "is_live": false,
-    "risk_level_id": null,
-    "start_time": "2026-12-02 11:09:03",
-    "source": "",
-    "twitch_channel": null,
-    "duration": 11524000,
-    "language": "English",
-    "is_mature": false,
-    "viewer_count": 2,
-    "tags": [],
-    "thumbnail": {
-      "src": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720",
-      "srcset": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=1080 1920w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720 1280w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=360 480w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=160 284w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=480 640w"
-    },
-    "views": 12,
-    "video": {
-      "id": 137209744,
-      "live_stream_id": 141511978,
-      "slug": null,
-      "thumb": null,
-      "s3": null,
-      "trading_platform_id": null,
-      "created_at": "2026-12-02T11:09:06.000000Z",
-      "updated_at": "2026-12-02T14:22:44.000000Z",
-      "uuid": "2e4ab292-ba83-476c-abb4-b022cfabe78f",
-      "views": 12,
-      "deleted_at": null,
-      "is_pruned": false,
-      "is_private": false,
-      "status": "public"
-    },
-    "categories": [
-      {
-        "id": 415,
-        "category_id": 1,
-        "name": "VTubers",
-        "slug": "vtubers",
-        "tags": [
-          "Action",
-          "Puzzle",
-          "Adventure Games",
-          "Shooter",
-          "FPS"
-        ],
-        "description": null,
-        "deleted_at": null,
-        "is_mature": false,
-        "viewers": 183,
+        "viewers": 571,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
