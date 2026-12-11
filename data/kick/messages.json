@@ -5,8 +5,173 @@
     "message": "SUCCESS"
   },
   "data": {
-    "messages": [],
-    "cursor": "1794660155019862",
+    "messages": [
+      {
+        "id": "404e99dc-0b8a-42dd-b7cc-148e8f52ffc6",
+        "chat_id": 138623,
+        "user_id": 140223,
+        "content": "hi",
+        "type": "message",
+        "metadata": "{\"message_ref\":\"1796920283855\"}",
+        "created_at": "2026-12-10T16:31:24Z",
+        "sender": {
+          "id": 140223,
+          "slug": "joqnix",
+          "username": "joqnix",
+          "identity": {
+            "color": "#6F87FF",
+            "badges": [
+              {
+                "type": "broadcaster",
+                "text": "Broadcaster",
+                "sort_order": 13
+              }
+            ],
+            "badges_v2": [
+              {
+                "name": "kick_founder22",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/kick_founder22_2a2d3875-276e-4d87-ab63-d7578d2e10c0.png",
+                "selected": true,
+                "sort_order": 2
+              },
+              {
+                "name": "level",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/52_72872aa8-77d8-4688-a9d1-a68fb7b27feb.png",
+                "metadata": {
+                  "level": 52
+                },
+                "selected": true,
+                "sort_order": 1
+              },
+              {
+                "name": "WorldofWarcraftForeverBeta",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/WorldofWarcraftForeverBeta_c4ae6085-8ec5-4905-bca5-23c56b9787d8.png",
+                "selected": true,
+                "sort_order": 4
+              },
+              {
+                "name": "SunsetK",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/SunsetK_4ab04125-e435-4e8a-a322-9400c8803491.png",
+                "selected": true,
+                "sort_order": 4
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "4f70390e-4707-4317-aa0a-73a5a97811b8",
+        "chat_id": 138623,
+        "user_id": 140223,
+        "content": "hi",
+        "type": "message",
+        "metadata": "{\"message_ref\":\"1796920250470\"}",
+        "created_at": "2026-12-10T16:30:50Z",
+        "sender": {
+          "id": 140223,
+          "slug": "joqnix",
+          "username": "joqnix",
+          "identity": {
+            "color": "#B9D6F6",
+            "badges": [
+              {
+                "type": "broadcaster",
+                "text": "Broadcaster",
+                "sort_order": 13
+              }
+            ],
+            "badges_v2": [
+              {
+                "name": "kick_founder22",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/kick_founder22_2a2d3875-276e-4d87-ab63-d7578d2e10c0.png",
+                "selected": true,
+                "sort_order": 2
+              },
+              {
+                "name": "level",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/52_72872aa8-77d8-4688-a9d1-a68fb7b27feb.png",
+                "metadata": {
+                  "level": 52
+                },
+                "selected": true,
+                "sort_order": 1
+              },
+              {
+                "name": "WorldofWarcraftForeverBeta",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/WorldofWarcraftForeverBeta_c4ae6085-8ec5-4905-bca5-23c56b9787d8.png",
+                "selected": true,
+                "sort_order": 4
+              },
+              {
+                "name": "SunsetK",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/SunsetK_4ab04125-e435-4e8a-a322-9400c8803491.png",
+                "selected": true,
+                "sort_order": 4
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "70806edc-e1c3-400b-a597-be934e94686e",
+        "chat_id": 138623,
+        "user_id": 140223,
+        "content": "hi",
+        "type": "message",
+        "metadata": "{\"message_ref\":\"1796920235392\"}",
+        "created_at": "2026-12-10T16:30:35Z",
+        "sender": {
+          "id": 140223,
+          "slug": "joqnix",
+          "username": "joqnix",
+          "identity": {
+            "color": "#B9D6F6",
+            "badges": [
+              {
+                "type": "broadcaster",
+                "text": "Broadcaster",
+                "sort_order": 13
+              }
+            ],
+            "badges_v2": [
+              {
+                "name": "kick_founder22",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/kick_founder22_2a2d3875-276e-4d87-ab63-d7578d2e10c0.png",
+                "selected": true,
+                "sort_order": 2
+              },
+              {
+                "name": "level",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/52_72872aa8-77d8-4688-a9d1-a68fb7b27feb.png",
+                "metadata": {
+                  "level": 52
+                },
+                "selected": true,
+                "sort_order": 1
+              },
+              {
+                "name": "SunsetK",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/SunsetK_4ab04125-e435-4e8a-a322-9400c8803491.png",
+                "selected": true,
+                "sort_order": 4
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "cursor": "1794735521534842",
     "pinned_message": null
   }
 }
