@@ -7,13 +7,13 @@
   "data": {
     "messages": [
       {
-        "id": "e2ba6ea3-49ae-4606-9e01-509f1488c579",
+        "id": "dbcdfd75-2a76-4a33-90ef-181ee0d5e52f",
         "chat_id": 138623,
         "user_id": 7404530,
-        "content": "joqnix just went live playing VTubers!",
+        "content": "yemadistr103 just followed the stream! \ud83d\udc9a",
         "type": "message",
         "metadata": null,
-        "created_at": "2026-12-12T05:21:51Z",
+        "created_at": "2026-12-13T13:10:15Z",
         "sender": {
           "id": 7404530,
           "slug": "fossabot",
@@ -37,13 +37,103 @@
         }
       },
       {
-        "id": "0a8c8861-f98e-4e27-9ade-3e045b281002",
+        "id": "6d18aad3-e56b-4a8e-85a0-070492909703",
+        "chat_id": 138623,
+        "user_id": 30937139,
+        "content": "hi hi",
+        "type": "message",
+        "metadata": "{\"message_ref\":\"1797167410350\"}",
+        "created_at": "2026-12-13T13:10:10Z",
+        "sender": {
+          "id": 30937139,
+          "slug": "ert333",
+          "username": "ert333",
+          "identity": {
+            "color": "#FFFFFF",
+            "badges": [],
+            "badges_v2": [
+              {
+                "name": "level",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/22_f0dcac43-ed99-482b-a0ff-d9048b25475d.png",
+                "metadata": {
+                  "level": 22
+                },
+                "selected": true,
+                "sort_order": 1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "8aed6e82-2c93-4ece-8f9d-85735a4b188f",
+        "chat_id": 138623,
+        "user_id": 30937139,
+        "content": "[emote:5748119:collectiblespeepoWave]",
+        "type": "message",
+        "metadata": "{\"message_ref\":\"1797167278628\"}",
+        "created_at": "2026-12-13T13:07:58Z",
+        "sender": {
+          "id": 30937139,
+          "slug": "ert333",
+          "username": "ert333",
+          "identity": {
+            "color": "#FFFFFF",
+            "badges": [],
+            "badges_v2": [
+              {
+                "name": "level",
+                "badge_type": "global",
+                "image_url": "https://ext.cdn.kick.com/chat/badges/22_f0dcac43-ed99-482b-a0ff-d9048b25475d.png",
+                "metadata": {
+                  "level": 22
+                },
+                "selected": true,
+                "sort_order": 1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "bb0e4332-c205-496c-8ed6-42ba21049f5b",
+        "chat_id": 138623,
+        "user_id": 7404530,
+        "content": "joqnix just went live playing VTubers!",
+        "type": "message",
+        "metadata": null,
+        "created_at": "2026-12-13T13:07:34Z",
+        "sender": {
+          "id": 7404530,
+          "slug": "fossabot",
+          "username": "Fossabot",
+          "identity": {
+            "color": "#DEB2FF",
+            "badges": [
+              {
+                "type": "moderator",
+                "text": "Moderator",
+                "sort_order": 12
+              },
+              {
+                "type": "verified",
+                "text": "Verified channel",
+                "sort_order": 14
+              }
+            ],
+            "badges_v2": []
+          }
+        }
+      },
+      {
+        "id": "9465f656-0652-4559-9563-dd38550f4719",
         "chat_id": 138623,
         "user_id": 7404530,
         "content": "joqnix changed their title to \"\"!",
         "type": "message",
         "metadata": null,
-        "created_at": "2026-12-12T05:14:32Z",
+        "created_at": "2026-12-13T13:02:00Z",
         "sender": {
           "id": 7404530,
           "slug": "fossabot",
@@ -67,7 +157,7 @@
         }
       }
     ],
-    "cursor": "1794735728365713",
+    "cursor": "1795387883352831",
     "pinned_message": null
   }
 }
