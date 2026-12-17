@@ -5,8 +5,39 @@
     "message": "SUCCESS"
   },
   "data": {
-    "messages": [],
-    "cursor": "1795387883352831",
+    "messages": [
+      {
+        "id": "f4f2ffd7-af5e-4b9f-a6c7-0f104e39a915",
+        "chat_id": 138623,
+        "user_id": 7404530,
+        "content": "joqnix changed their title to \"\"!",
+        "type": "message",
+        "metadata": null,
+        "created_at": "2026-12-17T00:57:40Z",
+        "sender": {
+          "id": 7404530,
+          "slug": "fossabot",
+          "username": "Fossabot",
+          "identity": {
+            "color": "#DEB2FF",
+            "badges": [
+              {
+                "type": "moderator",
+                "text": "Moderator",
+                "sort_order": 12
+              },
+              {
+                "type": "verified",
+                "text": "Verified channel",
+                "sort_order": 14
+              }
+            ],
+            "badges_v2": []
+          }
+        }
+      }
+    ],
+    "cursor": "1795915061525867",
     "pinned_message": null
   }
 }
