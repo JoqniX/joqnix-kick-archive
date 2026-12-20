@@ -115,5 +115,62 @@
         "badges_v2": []
       }
     }
+  },
+  {
+    "id": "9a146bb0-d600-4930-bb87-e39b73f37d36",
+    "chat_id": 138623,
+    "user_id": 140223,
+    "content": "I wanna cry",
+    "type": "message",
+    "metadata": null,
+    "created_at": "2026-12-20T11:29:19Z",
+    "sender": {
+      "id": 140223,
+      "slug": "joqnix",
+      "username": "joqnix",
+      "identity": {
+        "color": "#6F87FF",
+        "badges": [
+          {
+            "type": "broadcaster",
+            "text": "Broadcaster",
+            "sort_order": 13
+          }
+        ],
+        "badges_v2": [
+          {
+            "name": "kick_founder22",
+            "badge_type": "global",
+            "image_url": "https://ext.cdn.kick.com/chat/badges/kick_founder22_2a2d3875-276e-4d87-ab63-d7578d2e10c0.png",
+            "selected": true,
+            "sort_order": 2
+          },
+          {
+            "name": "level",
+            "badge_type": "global",
+            "image_url": "https://ext.cdn.kick.com/chat/badges/54_29009a6a-53b8-42ab-acae-9ff8df811110.png",
+            "metadata": {
+              "level": 54
+            },
+            "selected": true,
+            "sort_order": 1
+          },
+          {
+            "name": "WorldofWarcraftForeverBeta",
+            "badge_type": "global",
+            "image_url": "https://ext.cdn.kick.com/chat/badges/WorldofWarcraftForeverBeta_c4ae6085-8ec5-4905-bca5-23c56b9787d8.png",
+            "selected": true,
+            "sort_order": 4
+          },
+          {
+            "name": "SunsetK",
+            "badge_type": "global",
+            "image_url": "https://ext.cdn.kick.com/chat/badges/SunsetK_4ab04125-e435-4e8a-a322-9400c8803491.png",
+            "selected": true,
+            "sort_order": 4
+          }
+        ]
+      }
+    }
   }
 ]
