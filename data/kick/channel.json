@@ -3,7 +3,7 @@
   "user_id": 140223,
   "slug": "joqnix",
   "is_banned": false,
-  "playback_url": "https://fa723fc1b171.us-west-2.playback.live-video.net/api/video/v1/us-west-2.196233775518.channel.ZCkulBebTQZR.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJFUzM4NCJ9.eyJhd3M6Y2hhbm5lbC1hcm4iOiJhcm46YXdzOml2czp1cy13ZXN0LTI6MTk2MjMzNzc1NTE4OmNoYW5uZWwvWkNrdWxCZWJUUVpSIiwiYXdzOmFjY2Vzcy1jb250cm9sLWFsbG93LW9yaWdpbiI6Imh0dHBzOi8va2ljay5jb20saHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20saHR0cHM6Ly8qLmtpY2subGl2ZSxodHRwczovL3BsYXllci5raWNrLmNvbSxodHRwczovL2FkbWluLmtpY2suY29tLGh0dHBzOi8vYmV0YS5raWNrLmNvbSxodHRwczovL25leHQua2ljay5jb20saHR0cHM6Ly9kYXNoYm9hcmQua2ljay5jb20saHR0cHM6Ly8qLnByZXZpZXcua2ljay5jb20saHR0cHM6Ly94Ym94LmtpY2suY29tLGh0dHBzOi8vcGxheXN0YXRpb24ua2ljay5jb20saHR0cHM6Ly90aXplbi5raWNrLmNvbSxodHRwczovL3dlYm9zLmtpY2suY29tLGh0dHBzOi8vKi5raWNrLXByZXByb2R1Y3Rpb24uY29tLGh0dHBzOi8vKi5raWNrLWRldmVsb3BtZW50LmNvbSIsImF3czpzdHJpY3Qtb3JpZ2luLWVuZm9yY2VtZW50IjpmYWxzZSwiYXdzOmFkcy1vcHQtb3V0Ijp0cnVlLCJleHAiOjE3OTgwOTYwNDF9.OmINtHlSGWxmk-jFD-q-rUfnwhkkTcsWqHpFALZHZxF98ZChxtQbT8Z0ziD_GmRFhb8rOmWuFiZLD2qrDfqFfkUJbGEaaQtwnGKFfkodiqtUIfCPous_M5QbK_E0CCCq",
+  "playback_url": "https://fa723fc1b171.us-west-2.playback.live-video.net/api/video/v1/us-west-2.196233775518.channel.ZCkulBebTQZR.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJFUzM4NCJ9.eyJhd3M6Y2hhbm5lbC1hcm4iOiJhcm46YXdzOml2czp1cy13ZXN0LTI6MTk2MjMzNzc1NTE4OmNoYW5uZWwvWkNrdWxCZWJUUVpSIiwiYXdzOmFjY2Vzcy1jb250cm9sLWFsbG93LW9yaWdpbiI6Imh0dHBzOi8va2ljay5jb20saHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20saHR0cHM6Ly8qLmtpY2subGl2ZSxodHRwczovL3BsYXllci5raWNrLmNvbSxodHRwczovL2FkbWluLmtpY2suY29tLGh0dHBzOi8vYmV0YS5raWNrLmNvbSxodHRwczovL25leHQua2ljay5jb20saHR0cHM6Ly9kYXNoYm9hcmQua2ljay5jb20saHR0cHM6Ly8qLnByZXZpZXcua2ljay5jb20saHR0cHM6Ly94Ym94LmtpY2suY29tLGh0dHBzOi8vcGxheXN0YXRpb24ua2ljay5jb20saHR0cHM6Ly90aXplbi5raWNrLmNvbSxodHRwczovL3dlYm9zLmtpY2suY29tLGh0dHBzOi8vKi5raWNrLXByZXByb2R1Y3Rpb24uY29tLGh0dHBzOi8vKi5raWNrLWRldmVsb3BtZW50LmNvbSIsImF3czpzdHJpY3Qtb3JpZ2luLWVuZm9yY2VtZW50IjpmYWxzZSwiYXdzOmFkcy1vcHQtb3V0Ijp0cnVlLCJleHAiOjE3OTgxMjMzOTh9.LO-O5li31MSFz0rc11Ta9TGNwC8MA55590qyZ6wIr8NHNa1_fjdSN-KCLDoaJqCMSCJYB-gpOujrXML1bjz17ViH_VKXKpl3HW9udzJ-Fj-NcwJ2K7hL5u1Depep9P65",
   "vod_enabled": true,
   "subscription_enabled": true,
   "is_affiliate": true,
@@ -157,51 +157,7 @@
   "banner_image": {
     "url": "https://files.kick.com/images/channel/138623/banner_image/b6dbbe75-ae4d-49c1-b5b2-f0e5119ed4a5"
   },
-  "livestream": {
-    "id": 145431089,
-    "slug": "6cb7cc27-fortnite-20-early-christmas-present-finally-got-new-internet-enjp-joqnix",
-    "channel_id": 138623,
-    "created_at": "2026-12-24 05:06:21",
-    "session_title": "Fortnite #20 \u250a \u2726 Early Christmas Present!!! FINALLY GOT NEW INTERNET!! ~ EN/JP | JoqniX",
-    "is_live": true,
-    "risk_level_id": null,
-    "start_time": "2026-12-24 05:06:17",
-    "source": null,
-    "twitch_channel": null,
-    "duration": 0,
-    "language": "English",
-    "is_mature": false,
-    "viewer_count": 2,
-    "thumbnail": null,
-    "lang_iso": "en",
-    "tags": [],
-    "categories": [
-      {
-        "id": 415,
-        "category_id": 1,
-        "name": "VTubers",
-        "slug": "vtubers",
-        "tags": [
-          "Action",
-          "Puzzle",
-          "Adventure Games",
-          "Shooter",
-          "FPS"
-        ],
-        "description": null,
-        "deleted_at": null,
-        "is_mature": false,
-        "viewers": 229,
-        "is_fallback": false,
-        "category": {
-          "id": 1,
-          "name": "Games",
-          "slug": "games",
-          "icon": "\ud83d\udd79\ufe0f"
-        }
-      }
-    ]
-  },
+  "livestream": null,
   "role": null,
   "muted": false,
   "follower_badges": [],
@@ -226,7 +182,7 @@
       "description": null,
       "deleted_at": null,
       "is_mature": false,
-      "viewers": 229,
+      "viewers": 324,
       "is_fallback": false,
       "banner": {
         "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
