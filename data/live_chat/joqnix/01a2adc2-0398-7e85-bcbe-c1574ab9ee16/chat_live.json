@@ -85,5 +85,24 @@
         ]
       }
     }
+  },
+  {
+    "id": "2d0e5763-d1fc-472b-a3ee-a14e99469b49",
+    "chat_id": 138623,
+    "user_id": 132156727,
+    "content": "hey, how are ya?",
+    "type": "message",
+    "metadata": "{\"message_ref\":\"1798216262370\"}",
+    "created_at": "2026-12-25T16:31:02Z",
+    "sender": {
+      "id": 132156727,
+      "slug": "apple81745",
+      "username": "apple81745",
+      "identity": {
+        "color": "#6F87FF",
+        "badges": [],
+        "badges_v2": []
+      }
+    }
   }
 ]
