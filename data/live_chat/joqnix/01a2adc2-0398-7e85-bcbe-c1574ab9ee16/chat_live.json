@@ -28,5 +28,62 @@
         "badges_v2": []
       }
     }
+  },
+  {
+    "id": "842ad58b-9c69-4b65-9d8f-84929719a7f0",
+    "chat_id": 138623,
+    "user_id": 140223,
+    "content": "https://www.mouse-jp.co.jp/store/g/gngear-j6a7g60wtbedw101dec/?srsltid=AY6E961KLLtGdMzR0Ns01WFMz_ApxAHhM30IWgRu82cnYLvujrhCkgLX",
+    "type": "message",
+    "metadata": null,
+    "created_at": "2026-12-25T15:46:09Z",
+    "sender": {
+      "id": 140223,
+      "slug": "joqnix",
+      "username": "joqnix",
+      "identity": {
+        "color": "#6F87FF",
+        "badges": [
+          {
+            "type": "broadcaster",
+            "text": "Broadcaster",
+            "sort_order": 13
+          }
+        ],
+        "badges_v2": [
+          {
+            "name": "kick_founder22",
+            "badge_type": "global",
+            "image_url": "https://ext.cdn.kick.com/chat/badges/kick_founder22_2a2d3875-276e-4d87-ab63-d7578d2e10c0.png",
+            "selected": true,
+            "sort_order": 2
+          },
+          {
+            "name": "level",
+            "badge_type": "global",
+            "image_url": "https://ext.cdn.kick.com/chat/badges/55_285f841d-6df5-443e-a9f7-bbaab31306e3.png",
+            "metadata": {
+              "level": 55
+            },
+            "selected": true,
+            "sort_order": 1
+          },
+          {
+            "name": "WorldofWarcraftForeverBeta",
+            "badge_type": "global",
+            "image_url": "https://ext.cdn.kick.com/chat/badges/WorldofWarcraftForeverBeta_c4ae6085-8ec5-4905-bca5-23c56b9787d8.png",
+            "selected": true,
+            "sort_order": 4
+          },
+          {
+            "name": "SunsetK",
+            "badge_type": "global",
+            "image_url": "https://ext.cdn.kick.com/chat/badges/SunsetK_4ab04125-e435-4e8a-a322-9400c8803491.png",
+            "selected": true,
+            "sort_order": 4
+          }
+        ]
+      }
+    }
   }
 ]
