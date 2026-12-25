@@ -52,7 +52,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 305,
+        "viewers": 306,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
@@ -114,7 +114,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 305,
+        "viewers": 306,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
@@ -176,7 +176,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 305,
+        "viewers": 306,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
@@ -238,69 +238,7 @@
         "description": null,
         "deleted_at": null,
         "is_mature": false,
-        "viewers": 305,
-        "is_fallback": false,
-        "banner": {
-          "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
-          "url": "https://files.kick.com/images/subcategories/415/banner/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b"
-        }
-      }
-    ]
-  },
-  {
-    "id": 144414864,
-    "slug": "f03b9b529599fb26-outdoor-stream-27-its-been-a-while-a-winter-morning-in-japan-enjp-joqnix",
-    "channel_id": 138623,
-    "created_at": "2026-12-18 09:54:55",
-    "session_title": "\u304a\u305d\u3068\u96d1\u8ac7\u30fbOutdoor Stream #27\u250a \u2726 It's Been a While... A Winter Morning in Japan \ud83c\udf8b\ud83c\udf1f\u2728~ EN/JP | JoqniX",
-    "is_live": false,
-    "risk_level_id": null,
-    "start_time": "2026-12-18 09:54:54",
-    "source": "",
-    "twitch_channel": null,
-    "duration": 11236000,
-    "language": "English",
-    "is_mature": false,
-    "viewer_count": 1,
-    "tags": [],
-    "thumbnail": {
-      "src": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720",
-      "srcset": "https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=1080 1920w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=720 1280w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=360 480w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=160 284w, https://web.kick.com/api/v1/channels/138623/thumbnail.jpeg?height=480 640w"
-    },
-    "views": 24,
-    "video": {
-      "id": 140112407,
-      "live_stream_id": 144414864,
-      "slug": null,
-      "thumb": null,
-      "s3": null,
-      "trading_platform_id": null,
-      "created_at": "2026-12-18T09:54:55.000000Z",
-      "updated_at": "2026-12-18T13:03:45.000000Z",
-      "uuid": "01a28893-71b0-77c4-b4d9-0f302ffd3ce0",
-      "views": 24,
-      "deleted_at": null,
-      "is_pruned": false,
-      "is_private": false,
-      "status": "public"
-    },
-    "categories": [
-      {
-        "id": 415,
-        "category_id": 1,
-        "name": "VTubers",
-        "slug": "vtubers",
-        "tags": [
-          "Action",
-          "Puzzle",
-          "Adventure Games",
-          "Shooter",
-          "FPS"
-        ],
-        "description": null,
-        "deleted_at": null,
-        "is_mature": false,
-        "viewers": 305,
+        "viewers": 306,
         "is_fallback": false,
         "banner": {
           "responsive": "https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_408_408.webp 408w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_341_341.webp 341w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_285_285.webp 285w, https://files.kick.com/images/subcategories/415/banner/responsives/cbee4afe-c6d2-40d2-ae0d-e8f1bb6d6e6b___banner_238_238.webp 238w",
