@@ -957,5 +957,19 @@
     "timestamp": 1798465762,
     "duration_seconds": 131496000,
     "title": "24/7 @joqnix | VODS AND STREAMS"
+  },
+  "01a2cf11-e068-7000-a1d1-46ed263d5f9f": {
+    "platform": "kick",
+    "channel": "joqnix247",
+    "timestamp": 1798770386,
+    "duration_seconds": 351000,
+    "title": "24/7 @joqnix | VODS AND STREAMS"
+  },
+  "01a2c4c4-f988-7f52-befd-0b631f333db6": {
+    "platform": "kick",
+    "channel": "joqnix247",
+    "timestamp": 1798597578,
+    "duration_seconds": 172812000,
+    "title": "24/7 @joqnix | VODS AND STREAMS"
   }
 }
