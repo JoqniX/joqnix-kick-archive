@@ -58,5 +58,35 @@
         ]
       }
     }
+  },
+  {
+    "id": "3d5ec2cd-5eb6-4bfa-ab94-461c46a5b1c5",
+    "chat_id": 91090947,
+    "user_id": 141880012,
+    "content": "[emote:1470266:EtSilenceCorgiDonut]",
+    "type": "message",
+    "metadata": "{\"message_ref\":\"1798855218446\"}",
+    "created_at": "2027-01-02T02:00:19Z",
+    "sender": {
+      "id": 141880012,
+      "slug": "brybry67s-big-bro",
+      "username": "brybry67s_big_bro",
+      "identity": {
+        "color": "#6F87FF",
+        "badges": [],
+        "badges_v2": [
+          {
+            "name": "level",
+            "badge_type": "global",
+            "image_url": "https://ext.cdn.kick.com/chat/badges/16_d3bd37f4-2442-43cb-99b8-eeaec77d1e61.png",
+            "metadata": {
+              "level": 16
+            },
+            "selected": true,
+            "sort_order": 1
+          }
+        ]
+      }
+    }
   }
 ]
